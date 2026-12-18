@@ -1,6 +1,8 @@
 # ChatGPT Client
 
-[简体中文](README-zh_CN.md)
+[简体中文](README-zh_CN.md) · [Download ChatGPT Client](https://github.com/djbird2046/chatgpt-client/releases/latest)
+
+> Related project · [DeepSeek Client](https://github.com/djbird2046/deepseek-client) · [Download DeepSeek Client](https://github.com/djbird2046/deepseek-client/releases/latest)
 
 Since `ChatGPT Classic` has officially announced that it will be discontinued on January 30, 2027, but because the author personally prefers to use Chat and Codex as two separate apps, a wrapper client has been specifically packaged. It is a pure wrapper that does not save user information and can be used safely.
 Special thanks to [Vitul](https://github.com/agentos-org/vitul) for this packaging—it is simple and easy to use, and highly recommended.

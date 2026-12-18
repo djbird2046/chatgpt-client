@@ -1,6 +1,8 @@
 # ChatGPT Client
 
-[English](README.md)
+[English](README.md) · [下载 ChatGPT Client](https://github.com/djbird2046/chatgpt-client/releases/latest)
+
+> 关联项目 · [DeepSeek Client](https://github.com/djbird2046/deepseek-client) · [下载 DeepSeek Client](https://github.com/djbird2046/deepseek-client/releases/latest)
 
 由于 `ChatGPT Classic` 官方宣布于2027年1月30日不再使用，但由于作者个人习惯于Chat和Codex分开2个App使用，所以特意封装了一个套壳客户端，纯套壳不保存用户信息，可安全使用。
 特别感谢 [Vitul](https://github.com/agentos-org/vitul) 用于本次封装，简单易用，强烈推荐。
