@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "productName": "ChatGPT Client",
   "version": "0.1.1",
-  "identifier": "net.djbird.chatgptshell",
+  "identifier": "net.djbird.chatgptclient",
   "app": {
     "windows": [
       {

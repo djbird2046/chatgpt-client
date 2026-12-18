@@ -25,7 +25,7 @@ Special thanks to [Vitul](https://github.com/agentos-org/vitul) for this packagi
 
 ## Install on Apple Silicon
 
-Download the `.dmg` from the latest release, open it, and drag the `.app` to `Applications`. The app uses the bundle identifier `net.djbird.chatgptshell`. [Latest release](https://github.com/djbird2046/chatgpt-client/releases/latest)
+Download the `.dmg` from the latest release, open it, and drag the `.app` to `Applications`. [Latest release](https://github.com/djbird2046/chatgpt-client/releases/latest)
 
 ## Build from source
 
@@ -36,6 +36,8 @@ npm ci
 npm run build
 open "src-vitul/target/release/bundle/macos/ChatGPT Client.app"
 ```
+
+The app built from source uses the bundle identifier `net.djbird.chatgptclient`.
 
 The build has been verified on Apple Silicon with macOS 27.2.1. Intel Macs and older macOS versions have yet to be verified. The build uses ad hoc signing for local use.
 

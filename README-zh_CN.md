@@ -25,7 +25,7 @@
 
 ## 在 Apple Silicon Mac 上安装
 
-从最新版本下载并打开 `.dmg`，将其中的 `.app` 拖到「应用程序」。应用的 Bundle ID 为 `net.djbird.chatgptshell`。 [最新版本](https://github.com/djbird2046/chatgpt-client/releases/latest)
+从最新版本下载并打开 `.dmg`，将其中的 `.app` 拖到「应用程序」。 [最新版本](https://github.com/djbird2046/chatgpt-client/releases/latest)
 
 ## 从源码构建
 
@@ -36,6 +36,8 @@ npm ci
 npm run build
 open "src-vitul/target/release/bundle/macos/ChatGPT Client.app"
 ```
+
+从源码构建的应用使用 Bundle ID `net.djbird.chatgptclient`。
 
 已在 Apple Silicon 和 macOS 27.2.1 上验证构建。Intel Mac 和更早的 macOS 版本尚未验证。构建产物使用适合本地运行的 ad hoc 签名。
 
