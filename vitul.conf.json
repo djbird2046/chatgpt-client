@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "productName": "ChatGPT Shell",
+  "productName": "ChatGPT Client",
   "version": "0.1.1",
   "identifier": "net.djbird.chatgptshell",
   "app": {
@@ -8,7 +8,7 @@
       {
         "label": "main",
         "create": false,
-        "title": "ChatGPT Shell",
+        "title": "ChatGPT Client",
         "titleBarStyle": "Overlay",
         "hiddenTitle": true,
         "url": "https://chatgpt.com/",

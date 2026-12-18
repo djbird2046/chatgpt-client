@@ -1,4 +1,4 @@
-# ChatGPT Shell
+# ChatGPT Client
 
 [简体中文](README-zh_CN.md)
 
@@ -25,7 +25,7 @@ Special thanks to [Vitul](https://github.com/agentos-org/vitul) for this packagi
 
 ## Install on Apple Silicon
 
-Download `ChatGPT Shell.dmg`, open it, and drag `ChatGPT Shell.app` to `Applications`. The app uses the bundle identifier `net.djbird.chatgptshell`. [Latest release](https://github.com/djbird2046/chatgpt-shell/releases/latest)
+Download the `.dmg` from the latest release, open it, and drag the `.app` to `Applications`. The app uses the bundle identifier `net.djbird.chatgptshell`. [Latest release](https://github.com/djbird2046/chatgpt-client/releases/latest)
 
 ## Build from source
 
@@ -34,7 +34,7 @@ Install Node.js with npm, the Rust toolchain, and Apple's Xcode Command Line Too
 ```sh
 npm ci
 npm run build
-open "src-vitul/target/release/bundle/macos/ChatGPT Shell.app"
+open "src-vitul/target/release/bundle/macos/ChatGPT Client.app"
 ```
 
 The build has been verified on Apple Silicon with macOS 27.2.1. Intel Macs and older macOS versions have yet to be verified. The build uses ad hoc signing for local use.
@@ -51,9 +51,9 @@ On macOS Sequoia and later, with the field focused, you can use the system conte
 
 ### Google passkey sign-in
 
-Google's passkey prompt does not open in the current app. ChatGPT Shell displays the Google sign-in page in `WKWebView`. Apple requires the app and the sign-in domain to authorize an association on both sides before a web view can use that domain's passkeys. This build has no such association with Google's sign-in domain. [Apple passkey requirements for web views](https://developer.apple.com/documentation/authenticationservices/supporting-passkeys) · [Apple associated domains](https://developer.apple.com/documentation/xcode/supporting-associated-domains)
+Google's passkey prompt does not open in the current app. ChatGPT Client displays the Google sign-in page in `WKWebView`. Apple requires the app and the sign-in domain to authorize an association on both sides before a web view can use that domain's passkeys. This build has no such association with Google's sign-in domain. [Apple passkey requirements for web views](https://developer.apple.com/documentation/authenticationservices/supporting-passkeys) · [Apple associated domains](https://developer.apple.com/documentation/xcode/supporting-associated-domains)
 
-To continue signing in inside ChatGPT Shell, select **Try another way** on Google's passkey screen. Choose a method Google offers for your account, such as a password or a Google prompt on your phone. For passkey sign-in, open `chatgpt.com` in Safari or Chrome. The browser and ChatGPT Shell keep separate sign-in sessions. [Google passkey help](https://support.google.com/accounts/answer/13548313?hl=en)
+To continue signing in inside ChatGPT Client, select **Try another way** on Google's passkey screen. Choose a method Google offers for your account, such as a password or a Google prompt on your phone. For passkey sign-in, open `chatgpt.com` in Safari or Chrome. The browser and ChatGPT Client keep separate sign-in sessions. [Google passkey help](https://support.google.com/accounts/answer/13548313?hl=en)
 
 When reporting an issue, include your macOS version, Mac architecture, and steps to reproduce it. Remove account details and private chat content from screenshots and logs.
 

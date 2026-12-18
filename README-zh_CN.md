@@ -1,4 +1,4 @@
-# ChatGPT Shell
+# ChatGPT Client
 
 [English](README.md)
 
@@ -25,7 +25,7 @@
 
 ## 在 Apple Silicon Mac 上安装
 
-下载并打开 `ChatGPT Shell.dmg`，将 `ChatGPT Shell.app` 拖到「应用程序」。应用的 Bundle ID 为 `net.djbird.chatgptshell`。 [最新版本](https://github.com/djbird2046/chatgpt-shell/releases/latest)
+从最新版本下载并打开 `.dmg`，将其中的 `.app` 拖到「应用程序」。应用的 Bundle ID 为 `net.djbird.chatgptshell`。 [最新版本](https://github.com/djbird2046/chatgpt-client/releases/latest)
 
 ## 从源码构建
 
@@ -34,7 +34,7 @@
 ```sh
 npm ci
 npm run build
-open "src-vitul/target/release/bundle/macos/ChatGPT Shell.app"
+open "src-vitul/target/release/bundle/macos/ChatGPT Client.app"
 ```
 
 已在 Apple Silicon 和 macOS 27.2.1 上验证构建。Intel Mac 和更早的 macOS 版本尚未验证。构建产物使用适合本地运行的 ad hoc 签名。
@@ -51,9 +51,9 @@ open "src-vitul/target/release/bundle/macos/ChatGPT Shell.app"
 
 ### Google 通行密钥登录
 
-当前版本无法在应用内唤起 Google 通行密钥验证。ChatGPT Shell 通过 `WKWebView` 显示 Google 登录页。Apple 要求应用和登录域名双方配置关联，内嵌网页才能使用该域名的通行密钥。当前构建与 Google 登录域名没有建立这项关联。 [Apple 内嵌网页通行密钥要求](https://developer.apple.com/documentation/authenticationservices/supporting-passkeys) · [Apple 关联域名说明](https://developer.apple.com/documentation/xcode/supporting-associated-domains)
+当前版本无法在应用内唤起 Google 通行密钥验证。ChatGPT Client 通过 `WKWebView` 显示 Google 登录页。Apple 要求应用和登录域名双方配置关联，内嵌网页才能使用该域名的通行密钥。当前构建与 Google 登录域名没有建立这项关联。 [Apple 内嵌网页通行密钥要求](https://developer.apple.com/documentation/authenticationservices/supporting-passkeys) · [Apple 关联域名说明](https://developer.apple.com/documentation/xcode/supporting-associated-domains)
 
-要继续在 ChatGPT Shell 内登录，请在 Google 的通行密钥页面点击 **Try another way（尝试其他方式）**，选择 Google 为该账号提供的验证方式，例如密码或手机上的 Google 提示。如果需要使用通行密钥，可在 Safari 或 Chrome 中直接打开 `chatgpt.com`。浏览器和 ChatGPT Shell 各自保存登录状态。 [Google 通行密钥帮助](https://support.google.com/accounts/answer/13548313?hl=zh-Hans)
+要继续在 ChatGPT Client 内登录，请在 Google 的通行密钥页面点击 **Try another way（尝试其他方式）**，选择 Google 为该账号提供的验证方式，例如密码或手机上的 Google 提示。如果需要使用通行密钥，可在 Safari 或 Chrome 中直接打开 `chatgpt.com`。浏览器和 ChatGPT Client 各自保存登录状态。 [Google 通行密钥帮助](https://support.google.com/accounts/answer/13548313?hl=zh-Hans)
 
 反馈问题时，请附上 macOS 版本、Mac 芯片架构和复现步骤，并移除截图或日志里的账号信息和私人聊天内容。
 

@@ -9,6 +9,6 @@
         <string>zh-Hant</string>
     </array>
     <key>NSMicrophoneUsageDescription</key>
-    <string>ChatGPT Shell needs your microphone for dictation and voice conversations.</string>
+    <string>ChatGPT Client needs your microphone for dictation and voice conversations.</string>
 </dict>
 </plist>

@@ -2,6 +2,7 @@
 /node_modules/
 /ChatGPT.app/
 /ChatGPT Shell.app/
+/ChatGPT Client.app/
 /src-vitul/gen/schemas/
 /src-vitul/target/
 /src-vitul/tauri.conf.json

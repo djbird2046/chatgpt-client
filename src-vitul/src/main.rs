@@ -34,5 +34,5 @@ fn main() {
 
     builder
         .run(tauri::generate_context!())
-        .expect("failed to run ChatGPT Shell");
+        .expect("failed to run ChatGPT Client");
 }
