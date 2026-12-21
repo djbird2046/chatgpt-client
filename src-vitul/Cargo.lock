@@ -346,6 +346,8 @@ dependencies = [
  "objc2-web-kit",
  "tauri",
  "tauri-build",
+ "webview2-com",
+ "windows",
 ]
 
 [[package]]

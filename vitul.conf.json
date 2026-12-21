@@ -22,7 +22,7 @@
   "bundle": {
     "active": true,
     "targets": ["app"],
-    "icon": ["src-vitul/icons/ChatGPT.icns"],
+    "icon": ["src-vitul/icons/ChatGPT.icns", "src-vitul/icons/icon.ico"],
     "macOS": {
       "signingIdentity": "-",
       "hardenedRuntime": false

@@ -1,3 +1,8 @@
+#![cfg_attr(
+    all(target_os = "windows", not(debug_assertions)),
+    windows_subsystem = "windows"
+)]
+
 #[cfg(target_os = "macos")]
 mod external;
 #[cfg(target_os = "macos")]
@@ -8,6 +13,10 @@ mod navigation;
 mod shade;
 #[cfg(target_os = "macos")]
 mod titlebar;
+#[cfg(target_os = "windows")]
+mod windows;
+#[cfg(target_os = "windows")]
+mod windows_titlebar;
 
 fn main() {
     let builder = tauri::Builder::default();
@@ -31,6 +40,11 @@ fn main() {
             }
         })
         .on_menu_event(navigation::on_menu_event);
+
+    #[cfg(target_os = "windows")]
+    let builder = builder
+        .setup(windows::install)
+        .on_menu_event(windows::on_menu_event);
 
     builder
         .run(tauri::generate_context!())

@@ -3,7 +3,7 @@
   "version": "0.2.0",
   "private": true,
   "scripts": {
-    "build": "TAURI_APP_PATH=src-vitul vitul build --bundles app --ci -- --locked"
+    "build": "node scripts/build.cjs"
   },
   "devDependencies": {
     "@litevar/vitul": "0.5.6"
